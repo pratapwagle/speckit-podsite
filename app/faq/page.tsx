@@ -13,10 +13,10 @@ export default function FaqPage() {
       <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
         Help
       </p>
-      <h1 className="mt-3 font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+      <h1 className="mt-3 font-display text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
         Frequently asked questions
       </h1>
-      <p className="mt-4 text-base text-white/60">
+      <p className="mt-4 text-base text-muted">
         Quick answers about listening, schedule, and how the show works. Expand
         any question to read more.
       </p>

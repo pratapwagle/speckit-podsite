@@ -10,9 +10,9 @@ export function FaqList({ items }: FaqListProps) {
       {items.map((item) => (
         <details
           key={item.id}
-          className="group rounded-2xl border border-white/10 bg-panel/60 px-5 py-4 open:border-accent/30 open:bg-panel"
+          className="group rounded-2xl border border-edge bg-panel/70 px-5 py-4 open:border-accent/30 open:bg-panel"
         >
-          <summary className="cursor-pointer list-none font-display text-base font-semibold text-white marker:content-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent [&::-webkit-details-marker]:hidden">
+          <summary className="cursor-pointer list-none font-display text-base font-semibold text-fg marker:content-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent [&::-webkit-details-marker]:hidden">
             <span className="flex items-start justify-between gap-4">
               <span>{item.question}</span>
               <span
@@ -23,9 +23,7 @@ export function FaqList({ items }: FaqListProps) {
               </span>
             </span>
           </summary>
-          <p className="mt-3 text-sm leading-relaxed text-white/65">
-            {item.answer}
-          </p>
+          <p className="mt-3 text-sm leading-relaxed text-muted">{item.answer}</p>
         </details>
       ))}
     </div>

@@ -2,9 +2,17 @@
 
 A sleek, modern static podcast website built with **Next.js** (`output: 'export'`), **TypeScript**, and **Tailwind CSS**. Episode, show, and FAQ content is **embedded mock data** (no database, no live RSS feed).
 
-## Spec Kit feature
+## Spec Kit features
 
-Design and task docs live under [`specs/001-podcast-website/`](./specs/001-podcast-website/).
+- Podcast site: [`specs/001-podcast-website/`](./specs/001-podcast-website/)
+- Theme toggle: [`specs/002-theme-toggle/`](./specs/002-theme-toggle/)
+
+## Theme
+
+The header includes a **System / Light / Dark** preference control.
+
+- **System** (default): follows the device/browser color scheme; the control still shows *System*
+- **Light** / **Dark**: force that appearance and remember it in `localStorage` (`podsite-theme-preference`)
 
 ## Prerequisites
 

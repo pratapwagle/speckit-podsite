@@ -1,15 +1,59 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #0b0a12;
-  --color-ink-deep: #07060c;
-  --color-panel: #151225;
+  --color-ink: var(--surface);
+  --color-ink-deep: var(--surface-deep);
+  --color-panel: var(--panel);
+  --color-fg: var(--fg);
+  --color-muted: var(--fg-muted);
+  --color-subtle: var(--fg-subtle);
+  --color-faint: var(--fg-faint);
+  --color-edge: var(--border);
+  --color-edge-strong: var(--border-strong);
+  --color-chip: var(--chip);
+  --color-header: var(--header-bg);
   --color-accent: #ff6b4a;
   --color-accent-soft: #ff8a70;
   --color-violet: #7c5cff;
+  --color-on-accent: #0b0a12;
   --font-display: "Segoe UI", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Segoe UI", ui-sans-serif, system-ui, sans-serif;
-  --shadow-glow: 0 20px 60px rgba(124, 92, 255, 0.18);
+  --shadow-glow: 0 20px 60px var(--glow-shadow);
+}
+
+:root,
+[data-theme="dark"] {
+  --surface: #0b0a12;
+  --surface-deep: #07060c;
+  --panel: #151225;
+  --fg: #ffffff;
+  --fg-muted: rgba(255, 255, 255, 0.7);
+  --fg-subtle: rgba(255, 255, 255, 0.55);
+  --fg-faint: rgba(255, 255, 255, 0.4);
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --chip: rgba(255, 255, 255, 0.06);
+  --header-bg: rgba(11, 10, 18, 0.84);
+  --glow-1: rgba(124, 92, 255, 0.22);
+  --glow-2: rgba(255, 107, 74, 0.14);
+  --glow-shadow: rgba(124, 92, 255, 0.18);
+}
+
+[data-theme="light"] {
+  --surface: #f6f3fb;
+  --surface-deep: #ebe6f4;
+  --panel: #ffffff;
+  --fg: #14111f;
+  --fg-muted: rgba(20, 17, 31, 0.72);
+  --fg-subtle: rgba(20, 17, 31, 0.56);
+  --fg-faint: rgba(20, 17, 31, 0.42);
+  --border: rgba(20, 17, 31, 0.1);
+  --border-strong: rgba(20, 17, 31, 0.16);
+  --chip: rgba(20, 17, 31, 0.05);
+  --header-bg: rgba(246, 243, 251, 0.9);
+  --glow-1: rgba(124, 92, 255, 0.12);
+  --glow-2: rgba(255, 107, 74, 0.1);
+  --glow-shadow: rgba(124, 92, 255, 0.12);
 }
 
 @layer base {
@@ -18,10 +62,10 @@
   }
 
   body {
-    @apply min-h-screen bg-ink text-white antialiased;
+    @apply min-h-screen bg-ink text-fg antialiased;
     background-image:
-      radial-gradient(ellipse 80% 50% at 10% -10%, rgba(124, 92, 255, 0.22), transparent),
-      radial-gradient(ellipse 60% 40% at 90% 0%, rgba(255, 107, 74, 0.14), transparent);
+      radial-gradient(ellipse 80% 50% at 10% -10%, var(--glow-1), transparent),
+      radial-gradient(ellipse 60% 40% at 90% 0%, var(--glow-2), transparent);
   }
 
   :focus-visible {

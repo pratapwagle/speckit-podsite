@@ -18,14 +18,14 @@ export default function HomePage() {
         </p>
         <h1
           id="hero-heading"
-          className="mt-4 font-display text-4xl font-semibold tracking-tight text-white sm:text-5xl md:text-6xl"
+          className="mt-4 font-display text-4xl font-semibold tracking-tight text-fg sm:text-5xl md:text-6xl"
         >
           {show.name}
         </h1>
-        <p className="mt-5 text-lg leading-relaxed text-white/70 sm:text-xl">
+        <p className="mt-5 text-lg leading-relaxed text-muted sm:text-xl">
           {show.tagline}
         </p>
-        <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/55">
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-subtle">
           {show.description}
         </p>
       </section>
@@ -42,11 +42,11 @@ export default function HomePage() {
           <div>
             <h2
               id="latest-heading"
-              className="font-display text-2xl font-semibold tracking-tight text-white"
+              className="font-display text-2xl font-semibold tracking-tight text-fg"
             >
               Latest from the catalog
             </h2>
-            <p className="mt-1 text-sm text-white/50">
+            <p className="mt-1 text-sm text-subtle">
               A quick sample—explore all twenty episodes in the full archive.
             </p>
           </div>

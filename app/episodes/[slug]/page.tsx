@@ -60,17 +60,17 @@ export default async function EpisodePage({ params }: EpisodePageProps) {
             alt={episode.coverAlt ?? `Cover for ${episode.title}`}
             width={720}
             height={400}
-            className="mb-8 h-auto w-full max-w-md rounded-2xl border border-white/10 object-cover"
+            className="mb-8 h-auto w-full max-w-md rounded-2xl border border-edge object-cover"
             priority
           />
         ) : null}
-        <p className="text-sm text-white/50">
+        <p className="text-sm text-subtle">
           Episode {episode.number} · {episode.duration} · {episode.publishedAt}
         </p>
-        <h1 className="mt-3 font-display text-3xl font-semibold tracking-tight text-white break-words sm:text-4xl">
+        <h1 className="mt-3 font-display text-3xl font-semibold tracking-tight text-fg break-words sm:text-4xl">
           {episode.title}
         </h1>
-        <p className="mt-4 text-lg leading-relaxed text-white/65">
+        <p className="mt-4 text-lg leading-relaxed text-muted">
           {episode.summary}
         </p>
       </header>
@@ -80,7 +80,7 @@ export default async function EpisodePage({ params }: EpisodePageProps) {
           <AudioPlayer src={episode.audioSrc} title={episode.title} />
         </div>
       ) : (
-        <p className="mt-8 rounded-2xl border border-dashed border-white/15 bg-panel/40 px-4 py-3 text-sm text-white/55">
+        <p className="mt-8 rounded-2xl border border-dashed border-edge-strong bg-panel/40 px-4 py-3 text-sm text-subtle">
           Mock audio is not attached to this episode. Metadata and show notes are
           still available below.
         </p>
@@ -89,23 +89,23 @@ export default async function EpisodePage({ params }: EpisodePageProps) {
       <section className="mt-10" aria-labelledby="notes-heading">
         <h2
           id="notes-heading"
-          className="font-display text-xl font-semibold text-white"
+          className="font-display text-xl font-semibold text-fg"
         >
           Show notes
         </h2>
-        <p className="mt-4 text-base leading-relaxed text-white/70 break-words">
+        <p className="mt-4 text-base leading-relaxed text-muted break-words">
           {episode.description}
         </p>
       </section>
 
       <nav
         aria-label="Adjacent episodes"
-        className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-8 sm:flex-row sm:justify-between"
+        className="mt-12 flex flex-col gap-3 border-t border-edge pt-8 sm:flex-row sm:justify-between"
       >
         {older ? (
           <Link
             href={`/episodes/${older.slug}/`}
-            className="text-sm text-white/70 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            className="text-sm text-muted hover:text-fg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
             ← Ep. {older.number}: {older.title}
           </Link>
@@ -115,7 +115,7 @@ export default async function EpisodePage({ params }: EpisodePageProps) {
         {newer ? (
           <Link
             href={`/episodes/${newer.slug}/`}
-            className="text-sm text-white/70 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:text-right"
+            className="text-sm text-muted hover:text-fg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:text-right"
           >
             Ep. {newer.number}: {newer.title} →
           </Link>

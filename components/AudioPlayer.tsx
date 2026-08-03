@@ -5,8 +5,8 @@ interface AudioPlayerProps {
 
 export function AudioPlayer({ src, title }: AudioPlayerProps) {
   return (
-    <div className="rounded-2xl border border-white/10 bg-ink-deep/80 p-4 sm:p-5">
-      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-white/50">
+    <div className="rounded-2xl border border-edge bg-ink-deep/90 p-4 sm:p-5">
+      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-subtle">
         Play episode
       </p>
       <audio

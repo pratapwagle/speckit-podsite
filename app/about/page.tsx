@@ -14,13 +14,13 @@ export default function AboutPage() {
       <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
         About the show
       </p>
-      <h1 className="mt-3 font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+      <h1 className="mt-3 font-display text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
         Why {show.name} exists
       </h1>
-      <p className="mt-5 text-base leading-relaxed text-white/70 sm:text-lg">
+      <p className="mt-5 text-base leading-relaxed text-muted sm:text-lg">
         {show.description}
       </p>
-      <p className="mt-4 text-base leading-relaxed text-white/60">
+      <p className="mt-4 text-base leading-relaxed text-subtle">
         This site is a static demo with embedded mock episodes—no live feed, no
         database—so you can experience the full marketing and listening journey
         end to end.
@@ -29,7 +29,7 @@ export default function AboutPage() {
       <section className="mt-12" aria-labelledby="hosts-heading">
         <h2
           id="hosts-heading"
-          className="font-display text-2xl font-semibold text-white"
+          className="font-display text-2xl font-semibold text-fg"
         >
           Hosts
         </h2>
@@ -45,7 +45,7 @@ export default function AboutPage() {
       <p className="mt-10">
         <Link
           href="/episodes/"
-          className="inline-flex rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-ink hover:bg-accent-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="inline-flex rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-on-accent hover:bg-accent-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
           Start listening
         </Link>
