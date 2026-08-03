@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-label="Abstract podcast cover art">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151225"/>
+      <stop offset="50%" stop-color="#1f1840"/>
+      <stop offset="100%" stop-color="#0b0a12"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff6b4a"/>
+      <stop offset="100%" stop-color="#7c5cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="400" fill="url(#bg)"/>
+  <circle cx="560" cy="90" r="120" fill="#7c5cff" opacity="0.18"/>
+  <circle cx="140" cy="320" r="100" fill="#ff6b4a" opacity="0.14"/>
+  <g fill="url(#wave)">
+    <rect x="120" y="170" width="14" height="60" rx="7"/>
+    <rect x="150" y="140" width="14" height="120" rx="7"/>
+    <rect x="180" y="155" width="14" height="90" rx="7"/>
+    <rect x="210" y="120" width="14" height="160" rx="7"/>
+    <rect x="240" y="150" width="14" height="100" rx="7"/>
+    <rect x="270" y="130" width="14" height="140" rx="7"/>
+    <rect x="300" y="160" width="14" height="80" rx="7"/>
+    <rect x="330" y="145" width="14" height="110" rx="7"/>
+    <rect x="360" y="125" width="14" height="150" rx="7"/>
+    <rect x="390" y="155" width="14" height="90" rx="7"/>
+    <rect x="420" y="140" width="14" height="120" rx="7"/>
+    <rect x="450" y="165" width="14" height="70" rx="7"/>
+  </g>
+  <text x="120" y="340" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="28" font-weight="600" opacity="0.9">Signal &amp; Noise</text>
+</svg>

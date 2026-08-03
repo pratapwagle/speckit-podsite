@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="Portrait illustration of host Maya Chen">
+  <rect width="192" height="192" rx="32" fill="#1f1840"/>
+  <circle cx="96" cy="78" r="36" fill="#ff8a70"/>
+  <path d="M40 168c8-36 36-52 56-52s48 16 56 52" fill="#7c5cff"/>
+  <circle cx="84" cy="74" r="4" fill="#0b0a12"/>
+  <circle cx="108" cy="74" r="4" fill="#0b0a12"/>
+  <path d="M86 90c6 8 14 8 20 0" stroke="#0b0a12" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
